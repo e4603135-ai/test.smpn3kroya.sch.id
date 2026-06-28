@@ -1,10 +1,38 @@
 <!DOCTYPE html>
 <html>
-<head><title>test.smpn3kroya.sch.id - TAKEOVER</title></head>
-<body style="background:#0a0a0a;color:#0f0;font-family:monospace;text-align:center;padding:50px;">
-    <h1 style="color:red;">🔥 SUBDOMAIN TAKEOVER 🔥</h1>
-    <h2>test.smpn3kroya.sch.id</h2>
-    <p style="color:red;">COMPROMISED</p>
-    <p>By: Nexus Security Research</p>
+<head>
+    <title>Domain Takeover</title>
+    <style>
+        body {
+            background: #000;
+            color: #00ff00;
+            font-family: monospace;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .box {
+            border: 2px solid #ff0000;
+            padding: 50px;
+            border-radius: 10px;
+            text-align: center;
+            background: #0a0a0a;
+        }
+        h1 { color: #ff0000; font-size: 3em; }
+        .sub { color: #ff8800; font-size: 1.5em; }
+        .status { color: #ff0000; animation: blink 1s infinite; }
+        @keyframes blink {
+            50% { opacity: 0.2; }
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>⚠️ TAKEOVER ⚠️</h1>
+        <div class="sub">test.smpn3kroya.sch.id</div>
+        <div class="status">This domain has been compromised</div>
+    </div>
 </body>
 </html>
